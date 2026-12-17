@@ -1,6 +1,6 @@
 ## Full eCommerce made with Next.js
 
-This project was made for a customer that has not paid me, so I will let here for everyone to use
+Funny project
 
 ## Functionalities
 
